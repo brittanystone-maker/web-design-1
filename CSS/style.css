@@ -97,7 +97,7 @@ container {
 .hero-media {
     display: flex;
     justify-content: center;
-    margin: 0;
+    margin: 4px;
 }
 
 .hero-kicker {
@@ -115,7 +115,7 @@ container {
 .hero-lede {
     margin: 0 0 24px;
     max-width: 52 ch;
-    font-size: 28px;
+    font-size: 32px;
 }
 
     .btn {
@@ -237,4 +237,77 @@ container {
     font-size: 42px;
     text-transform: uppercase;
     letter-spacing: 1px;
+}
+
+@media (max-width: 960px) {
+  .hero-inner,
+  .featured-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: var(--space-7) 0;
+  }
+
+  .featured-work {
+    padding: var(--space-7) 0;
+  }
+
+  .work-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-nav .nav-list {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    width: min(var(--container), calc(100% - 32px));
+  }
+
+  .hero-lede,
+  .featured-description {
+    font-size: 15px;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  body {
+    padding: 16px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hero {
+    text-align: center;
+  }
+
+  .section {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .button,
+  button {
+    width: 100%;
+  }
 }
